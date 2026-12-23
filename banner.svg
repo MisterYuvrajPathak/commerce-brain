@@ -1,9 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320">
-<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
-<stop offset="0" stop-color="#dbeafe"/><stop offset=".55" stop-color="#ede9fe"/><stop offset="1" stop-color="#dcfce7"/>
-</linearGradient></defs>
-<rect width="1280" height="320" fill="url(#g)"/>
-<rect x="240" y="60" width="800" height="200" rx="28" fill="rgba(255,255,255,0.65)"/>
-<text x="640" y="150" text-anchor="middle" font-family="system-ui,sans-serif" font-size="64" font-weight="800" fill="#14213d">🧠 Commerce Brain</text>
-<text x="640" y="205" text-anchor="middle" font-family="system-ui,sans-serif" font-size="26" fill="#3b4a6b">Real profit before ad spend — COD · RTO · CAC included</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="Commerce Brain">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#05070d"/><stop offset=".55" stop-color="#171006"/><stop offset="1" stop-color="#05070d"/></linearGradient>
+<linearGradient id="acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f2f5fb"/><stop offset=".55" stop-color="#fbbf24"/><stop offset="1" stop-color="#ea580c"/></linearGradient>
+<radialGradient id="glow" cx=".14" cy="0" r=".9"><stop offset="0" stop-color="#f59e0b" stop-opacity=".30"/><stop offset="1" stop-color="#f59e0b" stop-opacity="0"/></radialGradient>
+<radialGradient id="glow2" cx=".9" cy="1" r=".8"><stop offset="0" stop-color="#ea580c" stop-opacity=".24"/><stop offset="1" stop-color="#ea580c" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1280" height="320" rx="28" fill="url(#bg)"/>
+<rect width="1280" height="320" rx="28" fill="url(#glow)"/><rect width="1280" height="320" rx="28" fill="url(#glow2)"/>
+<g stroke="#ffffff" stroke-opacity=".045"><path d="M0 80H1280M0 160H1280M0 240H1280M213 0V320M426 0V320M640 0V320M853 0V320M1066 0V320"/></g>
+<rect x="1" y="1" width="1278" height="318" rx="27" fill="none" stroke="#ffffff" stroke-opacity=".14"/>
+<rect x="290" y="58" width="700" height="204" rx="30" fill="#ffffff" fill-opacity=".045"/>
+<rect x="290" y="58" width="700" height="204" rx="30" fill="none" stroke="#ffffff" stroke-opacity=".16"/>
+<text x="640" y="152" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="66" font-weight="800" letter-spacing="-1.5" fill="url(#acc)">🧠 Commerce Brain</text>
+<text x="640" y="208" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="27" fill="#c9bda6">Real profit before ad spend — COD · RTO · CAC included</text>
+<g fill="#f59e0b"><circle cx="560" cy="238" r="4"/><circle cx="640" cy="238" r="4" fill-opacity=".65"/><circle cx="720" cy="238" r="4" fill-opacity=".35"/></g>
 </svg>

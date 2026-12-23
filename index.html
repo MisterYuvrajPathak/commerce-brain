@@ -3,6 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#05070d">
+<meta name="color-scheme" content="dark">
 <title>Commerce Brain — E-commerce & Dropshipping Decision System</title>
 <meta name="description" content="Product research scoring, supplier trust, India COD/RTO pricing & profit calculator, ad ROAS simulator and order tracker. Vanilla JS, no build step.">
 <meta name="keywords" content="dropshipping, ecommerce, product research, supplier, COD, RTO, ROAS, pricing calculator, india">
@@ -16,7 +18,7 @@
 <header class="hero">
   <h1>🧠 Commerce Brain</h1>
   <p>Product → Supplier → Price → Ads → Orders. Real profit, COD/RTO included — before you spend a rupee.</p>
-  <div class="presets">
+  <div class="presets" role="group" aria-label="Presets">
     <button data-preset="indiaCod">🇮🇳 India COD Gadget</button>
     <button data-preset="beauty">💄 Beauty Repeat-Buy</button>
     <button data-preset="global">🌍 Global Dropship</button>
@@ -32,7 +34,7 @@
     <label>Competition (0–10)<input type="range" id="pComp" min="0" max="10" value="6"><span></span></label>
     <label>Shipping ease (0–10)<input type="range" id="pShip" min="0" max="10" value="8"><span></span></label>
     <label>Repeat purchase (0–10)<input type="range" id="pRepeat" min="0" max="10" value="4"><span></span></label>
-    <div class="result" id="productResult"></div>
+    <div class="result" id="productResult" aria-live="polite"></div>
   </section>
 
   <section class="card" id="supplierCard">
@@ -42,7 +44,7 @@
     <label>On-time %<input type="number" id="sOnTime" value="94"></label>
     <label>Defect %<input type="number" id="sDefect" value="2"></label>
     <label>Response time (hrs)<input type="number" id="sResponse" value="6"></label>
-    <div class="result" id="supplierResult"></div>
+    <div class="result" id="supplierResult" aria-live="polite"></div>
   </section>
 
   <section class="card wide" id="pricingCard">
@@ -57,7 +59,7 @@
       <label>Ad cost / order (CAC) ₹<input type="number" id="prCac" value="180"></label>
       <label>GST %<input type="number" id="prGst" value="18"></label>
     </div>
-    <div class="result" id="pricingResult"></div>
+    <div class="result" id="pricingResult" aria-live="polite"></div>
   </section>
 
   <section class="card" id="roasCard">
@@ -67,7 +69,7 @@
     <label>Conversion rate %<input type="number" id="rCvr" step="0.1" value="2.4"></label>
     <label>AOV ₹<input type="number" id="rAov" value="999"></label>
     <label>RTO %<input type="number" id="rRto" value="28"></label>
-    <div class="result" id="roasResult"></div>
+    <div class="result" id="roasResult" aria-live="polite"></div>
   </section>
 
   <section class="card wide" id="ordersCard">
@@ -82,7 +84,7 @@
       <button type="submit">Add order</button>
       <button type="button" id="exportOrders">Export JSON</button>
     </form>
-    <div class="result" id="orderStats"></div>
+    <div class="result" id="orderStats" aria-live="polite"></div>
     <ul id="orderList"></ul>
   </section>
 </main>
