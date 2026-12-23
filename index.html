@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Commerce Brain — E-commerce & Dropshipping Decision System</title>
+<meta name="description" content="Product research scoring, supplier trust, India COD/RTO pricing & profit calculator, ad ROAS simulator and order tracker. Vanilla JS, no build step.">
+<meta name="keywords" content="dropshipping, ecommerce, product research, supplier, COD, RTO, ROAS, pricing calculator, india">
+<meta property="og:title" content="Commerce Brain">
+<meta property="og:description" content="Know your real profit before you spend on ads — COD, RTO and CAC included.">
+<meta property="og:type" content="website">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Commerce Brain","applicationCategory":"BusinessApplication","operatingSystem":"Web","offers":{"@type":"Offer","price":"0"}}</script>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header class="hero">
+  <h1>🧠 Commerce Brain</h1>
+  <p>Product → Supplier → Price → Ads → Orders. Real profit, COD/RTO included — before you spend a rupee.</p>
+  <div class="presets">
+    <button data-preset="indiaCod">🇮🇳 India COD Gadget</button>
+    <button data-preset="beauty">💄 Beauty Repeat-Buy</button>
+    <button data-preset="global">🌍 Global Dropship</button>
+  </div>
+</header>
+
+<main class="grid">
+  <section class="card" id="productCard">
+    <h2>🔎 Product Research Score</h2>
+    <label>Demand (0–10)<input type="range" id="pDemand" min="0" max="10" value="8"><span></span></label>
+    <label>Wow factor (0–10)<input type="range" id="pWow" min="0" max="10" value="7"><span></span></label>
+    <label>Gross margin %<input type="range" id="pMargin" min="0" max="90" value="65"><span></span></label>
+    <label>Competition (0–10)<input type="range" id="pComp" min="0" max="10" value="6"><span></span></label>
+    <label>Shipping ease (0–10)<input type="range" id="pShip" min="0" max="10" value="8"><span></span></label>
+    <label>Repeat purchase (0–10)<input type="range" id="pRepeat" min="0" max="10" value="4"><span></span></label>
+    <div class="result" id="productResult"></div>
+  </section>
+
+  <section class="card" id="supplierCard">
+    <h2>🏭 Supplier Trust</h2>
+    <label>Rating (0–5)<input type="number" id="sRating" step="0.1" value="4.6"></label>
+    <label>Years active<input type="number" id="sYears" value="6"></label>
+    <label>On-time %<input type="number" id="sOnTime" value="94"></label>
+    <label>Defect %<input type="number" id="sDefect" value="2"></label>
+    <label>Response time (hrs)<input type="number" id="sResponse" value="6"></label>
+    <div class="result" id="supplierResult"></div>
+  </section>
+
+  <section class="card wide" id="pricingCard">
+    <h2>💰 Pricing &amp; Profit — India COD / RTO</h2>
+    <div class="fields">
+      <label>Selling price ₹<input type="number" id="prPrice" value="999"></label>
+      <label>Product cost ₹<input type="number" id="prCost" value="320"></label>
+      <label>Forward shipping ₹<input type="number" id="prShipF" value="70"></label>
+      <label>RTO shipping ₹<input type="number" id="prShipR" value="70"></label>
+      <label>COD fee ₹<input type="number" id="prCod" value="40"></label>
+      <label>RTO %<input type="number" id="prRto" value="28"></label>
+      <label>Ad cost / order (CAC) ₹<input type="number" id="prCac" value="180"></label>
+      <label>GST %<input type="number" id="prGst" value="18"></label>
+    </div>
+    <div class="result" id="pricingResult"></div>
+  </section>
+
+  <section class="card" id="roasCard">
+    <h2>📣 Ad ROAS Simulator</h2>
+    <label>Daily budget ₹<input type="number" id="rBudget" value="2000"></label>
+    <label>CPC ₹<input type="number" id="rCpc" value="18"></label>
+    <label>Conversion rate %<input type="number" id="rCvr" step="0.1" value="2.4"></label>
+    <label>AOV ₹<input type="number" id="rAov" value="999"></label>
+    <label>RTO %<input type="number" id="rRto" value="28"></label>
+    <div class="result" id="roasResult"></div>
+  </section>
+
+  <section class="card wide" id="ordersCard">
+    <h2>📦 Order &amp; Inventory Tracker</h2>
+    <form id="orderForm" class="fields">
+      <label>Product<input id="oProduct" required placeholder="Mini humidifier"></label>
+      <label>Amount ₹<input id="oAmount" type="number" required value="999"></label>
+      <label>Cost ₹<input id="oCost" type="number" required value="570"></label>
+      <label>Status<select id="oStatus">
+        <option>pending</option><option>shipped</option><option>delivered</option>
+        <option>rto</option><option>cancelled</option></select></label>
+      <button type="submit">Add order</button>
+      <button type="button" id="exportOrders">Export JSON</button>
+    </form>
+    <div class="result" id="orderStats"></div>
+    <ul id="orderList"></ul>
+  </section>
+</main>
+<footer>Research &amp; planning tool — not financial advice. Validate with real test orders.</footer>
+<script src="js/core.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
